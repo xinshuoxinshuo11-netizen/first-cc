@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip --version)",
+      "Bash(python:*)",
+      "Bash(gh auth:*)",
+      "Bash(winget --version)",
+      "Bash(winget install:*)",
+      "Bash(gh --version)",
+      "Bash(curl -L -o /tmp/gh.msi \"https://github.com/cli/cli/releases/download/v2.92.0/gh_2.92.0_windows_amd64.msi\")",
+      "Bash(ping -n 1 github.com)",
+      "Bash(curl -sI https://github.com)",
+      "Bash(curl -sILk https://github.com)",
+      "Bash(powershell:*)",
+      "Bash(npm install:*)",
+      "Bash(npm uninstall:*)"
+    ]
+  }
+}
